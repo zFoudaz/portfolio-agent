@@ -1,4 +1,3 @@
-from langchain_groq import ChatGroq
 from langchain_openai import ChatOpenAI
 from github_ai_agent.config import settings
 
