@@ -3,7 +3,9 @@ from pydantic import Field
 from dotenv import find_dotenv
 
 class Settings(BaseSettings):
-    GROQ_API_KEY:str 
+    OPENAI_API_KEY:str
+    OPENAI_BASE_URL:str
+    OPENAI_MODEL:str
     DB_HOST:str
     DB_PORT:int
     DB_NAME:str
